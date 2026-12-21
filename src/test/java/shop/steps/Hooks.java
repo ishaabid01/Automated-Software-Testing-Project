@@ -1,0 +1,18 @@
+
+package shop.steps;
+
+import io.cucumber.java.Before;
+import io.cucumber.java.After;
+
+public class Hooks {
+
+    @Before
+    public void beforeScenario() {
+        System.out.println("Starting a new scenario...");
+    }
+
+    @After
+    public void afterScenario() {
+        System.out.println("Scenario execution completed.");
+    }
+}
